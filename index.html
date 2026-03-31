@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DISTRICT BARBER | Shibuya Tokyo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#top" class="header__logo">DISTRICT<span>BARBER</span></a>
+
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#about" class="header__nav-link">ABOUT</a></li>
+          <li><a href="#service" class="header__nav-link">SERVICE</a></li>
+          <li><a href="#access" class="header__nav-link">ACCESS</a></li>
+          <li><a href="#contact" class="header__nav-link header__nav-link--cta">BOOK NOW</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="top">
+    <div class="hero__bg" style="background-image: url('images/salon-interior.jpg');"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">SHIBUYA — TOKYO</p>
+      <h1 class="hero__title">
+        DISTRICT<br>BARBER
+      </h1>
+      <p class="hero__subtitle">
+        ストリートカルチャーと<br class="sp-only">本格技術が交わる場所
+      </p>
+      <div class="hero__actions">
+        <a href="#service" class="btn btn--primary">OUR SERVICES</a>
+        <a href="#access" class="btn btn--ghost">FIND US</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>SCROLL</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== TICKER ========== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>BARBERSHOP &nbsp;/&nbsp;</span>
+      <span>SHIBUYA TOKYO &nbsp;/&nbsp;</span>
+      <span>STREET CULTURE &nbsp;/&nbsp;</span>
+      <span>PRECISION CUT &nbsp;/&nbsp;</span>
+      <span>FADE SPECIALIST &nbsp;/&nbsp;</span>
+      <span>SINCE 2018 &nbsp;/&nbsp;</span>
+      <span>BARBERSHOP &nbsp;/&nbsp;</span>
+      <span>SHIBUYA TOKYO &nbsp;/&nbsp;</span>
+      <span>STREET CULTURE &nbsp;/&nbsp;</span>
+      <span>PRECISION CUT &nbsp;/&nbsp;</span>
+      <span>FADE SPECIALIST &nbsp;/&nbsp;</span>
+      <span>SINCE 2018 &nbsp;/&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrap">
+          <div class="about__image-frame">
+            <img src="images/styling-1.jpg" alt="スタイリストの施術風景" class="about__image">
+          </div>
+          <div class="about__image-label">EST. 2018 — TOKYO</div>
+        </div>
+
+        <div class="about__body">
+          <p class="section__tag">// ABOUT US</p>
+          <h2 class="section__title">WHERE THE STREET<br>MEETS THE CRAFT</h2>
+          <div class="about__text">
+            <p>DISTRICT BARBERは、渋谷のストリートシーンから生まれたバーバーショップ。単なるヘアサロンではなく、都市に生きるすべての人のための"スタイルの聖地"です。</p>
+            <p>ニューヨーク、ロンドン、東京——世界のストリートを旅してきたバーバーたちが、最高峰の技術と独自のセンスを持ち寄りました。フェードカット、ラインアップ、クラシックスタイル。すべてのオーダーに、一切の妥協はありません。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE ========== -->
+  <section class="service section" id="service">
+    <div class="service__bg-image" style="background-image: url('images/styling-2.jpg');"></div>
+    <div class="service__overlay"></div>
+    <div class="container service__container">
+      <div class="service__header">
+        <p class="section__tag section__tag--light">// SERVICES</p>
+        <h2 class="section__title section__title--light">OUR MENU</h2>
+        <p class="service__lead">オーダーメイドで、あなただけのスタイルに。</p>
+      </div>
+
+      <div class="service__grid">
+        <div class="service__card">
+          <div class="service__card-num">01</div>
+          <h3 class="service__card-title">PRECISION CUT</h3>
+          <p class="service__card-desc">丁寧なカウンセリングのもと、骨格・毛質に合わせた完全オーダーメイドのカット。フェードからクラシックまで幅広く対応。</p>
+          <div class="service__card-price">¥ 4,500</div>
+        </div>
+
+        <div class="service__card">
+          <div class="service__card-badge">POPULAR</div>
+          <div class="service__card-num">02</div>
+          <h3 class="service__card-title">CUT + SHAVE</h3>
+          <p class="service__card-desc">カットにストレートシェービングをプラス。クラシックバーバーの真髄を体験。顔剃りのあとの肌は別次元のなめらかさ。</p>
+          <div class="service__card-price">¥ 7,000</div>
+        </div>
+
+        <div class="service__card">
+          <div class="service__card-num">03</div>
+          <h3 class="service__card-title">FADE DESIGN</h3>
+          <p class="service__card-desc">スキンフェードからハイフェードまで、グラデーションの精度で差をつける。ラインアップのデザイン入れも対応可能。</p>
+          <div class="service__card-price">¥ 5,500</div>
+        </div>
+
+        <div class="service__card">
+          <div class="service__card-num">04</div>
+          <h3 class="service__card-title">COLOR + CUT</h3>
+          <p class="service__card-desc">ブリーチ・グレー・ダブルカラーなど、ストリートシーンで映えるカラーデザインを提案。カットとのトータルスタイリング。</p>
+          <div class="service__card-price">¥ 12,000〜</div>
+        </div>
+
+        <div class="service__card">
+          <div class="service__card-num">05</div>
+          <h3 class="service__card-title">HEAD SPA</h3>
+          <p class="service__card-desc">頭皮クレンジングとマッサージで、日常の疲れをリセット。健康な頭皮がスタイルを持続させる土台になる。</p>
+          <div class="service__card-price">¥ 3,000</div>
+        </div>
+
+        <div class="service__card">
+          <div class="service__card-num">06</div>
+          <h3 class="service__card-title">KIDS CUT</h3>
+          <p class="service__card-desc">12歳以下のお子様専用メニュー。プロのバーバーが安心・丁寧に対応。お子様の初めてのバーバー体験に。</p>
+          <div class="service__card-price">¥ 2,500</div>
+        </div>
+      </div>
+
+      <p class="service__note">※ 表示価格はすべて税込です。カラー料金はデザインにより変動します。</p>
+    </div>
+  </section>
+
+  <!-- ========== ACCESS ========== -->
+  <section class="access section" id="access">
+    <div class="container">
+      <div class="access__grid">
+        <div class="access__body">
+          <p class="section__tag">// ACCESS</p>
+          <h2 class="section__title">FIND<br>YOUR WAY</h2>
+          <ul class="access__list">
+            <li class="access__item">
+              <span class="access__item-label">ADDRESS</span>
+              <span class="access__item-value">〒150-0042 東京都渋谷区宇田川町 X-XX<br>DISTRICT BLDG 2F</span>
+            </li>
+            <li class="access__item">
+              <span class="access__item-label">STATION</span>
+              <span class="access__item-value">渋谷駅ハチ公口より徒歩5分</span>
+            </li>
+            <li class="access__item">
+              <span class="access__item-label">HOURS</span>
+              <span class="access__item-value">
+                平日（火曜除く）：11:00 — 21:00<br>
+                土・日・祝：10:00 — 20:00<br>
+                <small>定休日：毎週火曜日</small>
+              </span>
+            </li>
+            <li class="access__item">
+              <span class="access__item-label">TEL</span>
+              <span class="access__item-value">03-XXXX-XXXX</span>
+            </li>
+            <li class="access__item">
+              <span class="access__item-label">BOOKING</span>
+              <span class="access__item-value">電話・InstagramのDMにて受付中</span>
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn--outline-accent access__btn">BOOK AN APPOINTMENT</a>
+        </div>
+
+        <div class="access__map">
+          <div class="access__map-inner">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7477084304775!2d139.6971702!3d35.6580339!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ca6e9c57a75%3A0x12c794e42b4af2c2!2z5riL6LC35ae06KGT!5e0!3m2!1sja!2sjp!4v1700000000000"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="DISTRICT BARBER アクセスマップ">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / BOOK ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <p class="section__tag section__tag--light">// BOOK NOW</p>
+        <h2 class="section__title section__title--light">READY TO GET<br>A FRESH CUT?</h2>
+        <p class="contact__lead">ご予約はお電話またはInstagramのDMにてお気軽にどうぞ。<br>初めてのご来店も大歓迎です。</p>
+        <div class="contact__actions">
+          <a href="tel:03XXXXXXXX" class="btn btn--primary">CALL NOW</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--ghost-light">INSTAGRAM DM</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo-wrap">
+          <a href="#top" class="footer__logo">DISTRICT<span>BARBER</span></a>
+          <p class="footer__tagline">STREET CULTURE × PRECISION CRAFT</p>
+        </div>
+
+        <nav class="footer__nav">
+          <a href="#about">ABOUT</a>
+          <a href="#service">SERVICE</a>
+          <a href="#access">ACCESS</a>
+          <a href="#contact">BOOK NOW</a>
+        </nav>
+
+        <div class="footer__sns">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.741l7.73-8.835L1.254 2.25H8.08l4.259 5.629L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 DISTRICT BARBER</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ---- Scroll: header shrink ----
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('header--scrolled', window.scrollY > 60);
+    });
+
+    // ---- Hamburger menu ----
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('is-open');
+      nav.classList.toggle('is-open');
+    });
+    nav.querySelectorAll('.header__nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('is-open');
+        nav.classList.remove('is-open');
+      });
+    });
+
+    // ---- Smooth scroll ----
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = header.offsetHeight;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ---- Scroll reveal ----
+    const revealEls = document.querySelectorAll('.section, .service__card, .access__item');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
